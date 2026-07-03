@@ -18,3 +18,9 @@ Trong sơ đồ ERD vừa tạo, bạn đang thiếu trường trạng thái tha
 
 Prompt 7:
 Bây giờ hãy tổng hợp tất cả các phần trên thành một tài liệu Đặc tả Yêu cầu Phần mềm (SRS - Software Requirements Specification) hoàn chỉnh, chuyên nghiệp bằng tiếng Việt. Cấu trúc gồm: 1. Giới thiệu tổng quan; 2. Phạm vi & Phân hệ hệ thống; 3. Khách thể (Actors) & User Stories; 4. Sơ đồ Use Case; 5. Sơ đồ Cấu trúc Dữ liệu ERD. Lưu ý nghiêm ngặt: KHÔNG bao gồm các câu thoại thừa của AI như 'Dưới đây là...', 'Hy vọng tài liệu này giúp ích...', chỉ xuất ra nội dung tài liệu từ tiêu đề đến hết.
+
+Prompt 8:
+Tài liệu SRS hiện tại hơi ngắn. Hãy mở rộng chi tiết toàn bộ tài liệu, đặc biệt bổ sung phần 'Ràng buộc phi chức năng (Non-functional Requirements)', chi tiết hóa các trường dữ liệu trong bảng của phần ERD, và viết kịch bản luồng xử lý chính (Main Flow) cho 2 chức năng quan trọng nhất: 'Tự động tính phí & định tuyến' và 'Xử lý sự cố/Hoàn hàng'.
+
+Prompt 9:
+Hãy tổng hợp lại toàn bộ tài liệu SRS bản mở rộng chi tiết, chuyên nghiệp, loại bỏ hoàn toàn các câu thoại thừa của AI.
