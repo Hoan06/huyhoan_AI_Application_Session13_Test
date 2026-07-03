@@ -1,0 +1,20 @@
+Prompt 1:
+Bạn là một Chuyên gia Phân tích Hệ thống (System Analyst) cấp cao. Hãy cùng tôi thiết kế một hệ thống mang tên 'LogiTrack - Hệ thống Quản lý Giao nhận & Logistics'. Hệ thống này cần có ít nhất 3 phân hệ cốt lõi: (1) Quản lý Đơn hàng & Định tuyến, (2) Quản lý Đội xe & Tài xế, (3) Phân hệ Khách hàng & Tra cứu. Có ít nhất 3 đối tượng người dùng (Actors): Khách hàng gửi hàng (Sender), Tài xế giao hàng (Driver), và Nhân viên điều phối (Dispatcher). Hãy xác nhận bạn đã hiểu bối cảnh này và phản hồi ngắn gọn bằng cách tóm tắt mục tiêu của hệ thống.
+
+Prompt 2:
+Bây giờ, hãy viết chi tiết danh sách User Stories cho 3 Actors (Sender, Driver, Dispatcher) theo định dạng chuẩn: 'Là một... tôi muốn... để...'. Đảm bảo bao quát được toàn bộ chuỗi quy trình từ lúc tạo đơn, điều phối tài xế, tối ưu lộ trình, cho đến khi giao hàng thành công.
+
+Prompt 3:
+Phần User Stories rất tốt, nhưng tôi nhận thấy thiếu kịch bản cho trường hợp 'Giao hàng thất bại' (khách không nhận, sai địa chỉ) và quy trình 'Hoàn hàng' (Reverse Logistics). Hãy bổ sung thêm các User Stories liên quan đến việc xử lý sự cố này cho Driver và Dispatcher.
+
+Prompt 4:
+Dựa trên các User Stories trên, hãy tạo mã Mermaid để vẽ Sơ đồ Use Case (Use Case Diagram) cho toàn hệ thống. Hãy gom nhóm (boundary) các usecase theo 3 phân hệ cốt lõi đã định nghĩa ở Prompt 1 để sơ đồ rõ ràng, mạch lạc.
+
+Prompt 5:
+Hãy thiết kế cấu trúc cơ sở dữ liệu cho hệ thống LogiTrack dưới dạng mã Mermaid ERD. Yêu cầu: Định nghĩa rõ các thực thể (Users, Orders, Drivers, Vehicles, Shipments, TrackingLogs), hiển thị các trường dữ liệu quan trọng kèm kiểu dữ liệu (khóa chính, khóa ngoại), và thể hiện chính xác mối quan hệ (1-N, N-N).
+
+Prompt 6:
+Trong sơ đồ ERD vừa tạo, bạn đang thiếu trường trạng thái thanh toán của đơn hàng (COD hoặc đã thanh toán trước) và tọa độ GPS (Latitude, Longitude) của tài xế để tracking thời gian thực. Hãy cập nhật lại mã Mermaid ERD bổ sung các trường này vào bảng Orders và TrackingLogs.
+
+Prompt 7:
+Bây giờ hãy tổng hợp tất cả các phần trên thành một tài liệu Đặc tả Yêu cầu Phần mềm (SRS - Software Requirements Specification) hoàn chỉnh, chuyên nghiệp bằng tiếng Việt. Cấu trúc gồm: 1. Giới thiệu tổng quan; 2. Phạm vi & Phân hệ hệ thống; 3. Khách thể (Actors) & User Stories; 4. Sơ đồ Use Case; 5. Sơ đồ Cấu trúc Dữ liệu ERD. Lưu ý nghiêm ngặt: KHÔNG bao gồm các câu thoại thừa của AI như 'Dưới đây là...', 'Hy vọng tài liệu này giúp ích...', chỉ xuất ra nội dung tài liệu từ tiêu đề đến hết.
